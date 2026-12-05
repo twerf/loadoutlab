@@ -2,7 +2,7 @@
 layout: post
 title: "Best Mouse for Roblox Bedwars: Our Top 5 Picks for Competitive Play"
 description: "A buying guide for Roblox Bedwars players. Lightweight mice ranked by price and playstyle, with what actually matters for bridging and bed-breaking."
-image: /loadoutlab/assets/img/best-mouse-roblox-bedwars.png
+image: /assets/img/best-mouse-roblox-bedwars.png
 ---
 
 *As an Amazon Associate, Loadout Lab earns from qualifying purchases.*
