@@ -2,7 +2,7 @@
 layout: post
 title: Stop Your Keyboard from Ruining Your Stream (Without Spending $200)
 description: Mechanical keyboard clicking into your mic? Real fixes for Roblox streamers and YouTubers on a budget—quiet switch types, the best sub-$100 boards, and the cheap accessory hack that works.
-image: /loadoutlab/assets/img/quiet-keyboard-streaming.png
+image: /assets/img/quiet-keyboard-streaming.png
 keywords: quiet keyboard for streaming, mechanical keyboard quiet, keyboard clicks on mic, silent keyboard
 ---
 
